@@ -11,6 +11,7 @@ Developer tooling and AI coding-agent integrations by [Marco Vásquez Beltrán](
 
 | Repository | Description |
 | :--- | :--- |
+| [**agent-harness**](https://github.com/mavasbel-devtools/agent-harness) | OpenCode agent harness: skills, templates, profiles and validation tooling |
 | [**accounts-proxy**](https://github.com/mavasbel-devtools/accounts-proxy) | Local LLM proxy exposing standard endpoints on 127.0.0.1 for Anthropic, OpenAI, Gemini, and OpenRouter |
 | [**opencode-session-manager**](https://github.com/mavasbel-devtools/opencode-session-manager) | Tools for working with OpenCode sessions: TUI browser, Magic Context sync, and offline compaction |
 
